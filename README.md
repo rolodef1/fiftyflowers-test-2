@@ -41,16 +41,17 @@ You may refactor the existing structure or add new components as needed.
 
 ---
 
-## Getting Started
-```bash
-npm install
-npm run dev
-
----
+## Deployed link
+<a href="https://fiftyflowers-test-2.vercel.app/" target="_blank">Quick demo deployed link</a>
 
 ## Implementation notes
   - What you prioritized: I added filtering by category and type based on unique data within the data, placed a control to sort by price (no order, from lowest to highest and from highest to lowest), improved semantic markup and keyboard-only handling, improved the design and responsive functionality, and also placed a fallback when some important data is missing.
   - Tradeoffs you made: Minimal changes were made, no dependencies of any kind were added, the user experience is simple but functional
   - What you’d improve with more time: Implement a UI library, divide the functionalities into components, make a connection with an API for data persistence, and add the image attribute to the product.
   - Any assumptions you made: The data is obtained from the json data/products.json file; product attributes may be missing or have null, empty, or undefined values; there is no backend.
+
+## Getting Started
+```bash
+npm install
+npm run dev
 
